@@ -2,6 +2,10 @@
 
 Download the latest release here
 
+# Hot Key
+
+**Alt + Space**
+
 # Settings
 
 # Built-in Plugins
@@ -13,6 +17,7 @@ Download the latest release here
 |`:exit`|Exit reCLI|
 |`:plugins`|View all installed plugins|
 |`:history`|View all command history|
+|`:settings`|View all settings|
 
 ## Calculator
 

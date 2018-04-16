@@ -4,6 +4,8 @@ Welcome to the reCLI wiki!
 
 # For Users
 
+Hot key: Alt+Space
+
 * [Getting Started](https://github.com/StardustDL/reCLI/wiki/Users-Getting-Started)
 
 # For Developers
