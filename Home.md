@@ -4,11 +4,11 @@ Welcome to the reCLI wiki!
 
 # For Users
 
-* [Getting Started](https://github.com/StardustDL/reCLI/wiki/Users/Getting-Started)
+* [Getting Started](https://github.com/StardustDL/reCLI/wiki/Users-Getting-Started)
 
 # For Developers
 
-* [Getting Started](https://github.com/StardustDL/reCLI/wiki/Devs/Getting-Started)
+* [Getting Started](https://github.com/StardustDL/reCLI/wiki/Devs-Getting-Started)
 
 # Communication
 
